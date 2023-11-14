@@ -1,4 +1,4 @@
-# Range of functions
+## Range of functions
 FirstSpirit Connect for Commerce (CFC) is a generic solution to integrate e-commerce systems into FirstSpirit and enables editors to do the following:
 
 * Creating native shop content with FirstSpirit

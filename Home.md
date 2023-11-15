@@ -5,9 +5,8 @@ FirstSpirit Connect for Commerce (CFC) is a generic solution to integrate e-comm
 * Access to product and category information
 * Display shop elements and editorial content in the FirstSpirit preview simultaneously
 
-This project provides the necessary extensions for [Spryker](https://spryker.com/) to allow the usage with CFC.
-
-The integration has been developed for and tested with the Spryker shop version 202307.0.
+This project is a reference implementation of the necessary extensions for [Spryker](https://spryker.com/) to allow the usage with CFC.
+It has been developed for and tested with the Spryker shop version 202307.0.
 
 For more information about Connect for Commerce, see [the documentation](https://docs.e-spirit.com/ecom/fsconnect-com/FirstSpirit_Connect_for_Commerce_Documentation_EN.html).
 

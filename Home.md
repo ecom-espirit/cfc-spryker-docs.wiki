@@ -11,7 +11,6 @@ The integration has been developed for and tested with the Spryker shop version 
 
 For more information about Connect for Commerce, see [the documentation](https://docs.e-spirit.com/ecom/fsconnect-com/FirstSpirit_Connect_for_Commerce_Documentation_EN.html).
 
-
 ## Architecture
 ![image](https://github.com/ecom-espirit/cfc-spryker-docs/assets/67737044/6bcdccee-6f37-413b-b9d0-413d5a53abae)
 

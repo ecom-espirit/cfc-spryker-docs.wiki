@@ -16,7 +16,7 @@ For more information about Connect for Commerce, see [the documentation](https:/
 ![image](https://github.com/ecom-espirit/cfc-spryker-docs/assets/67737044/6bcdccee-6f37-413b-b9d0-413d5a53abae)
 
 * **Bridge** connects the CFC FirstSpirit module with the shop backend to allow fetching of product and category data to display it inside the ContentCreator
-  * Node.js based microservice
+  * Implementation provided as Node.js based microservice
   * Needs to be hosted so that the FirstSpirit server can access it and it can access the Spryker Glue API
   * Can be obtained from [GitHub](https://github.com/e-Spirit/fcecom-bridge-api-spryker)
   * See [documentation](https://docs.e-spirit.com/ecom/fsconnect-com/FirstSpirit_Connect_for_Commerce_Documentation_EN.html#bridge)

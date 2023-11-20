@@ -1,7 +1,7 @@
 ## Range of functions
 FirstSpirit Connect for Commerce (CFC) is a generic solution to integrate e-commerce systems into FirstSpirit and enables editors to do the following:
 
-* Creating native shop content with FirstSpirit
+* Create native shop content with FirstSpirit
 * Access to product and category information
 * Display shop elements and editorial content in the FirstSpirit preview simultaneously
 
@@ -13,7 +13,7 @@ For more information about Connect for Commerce, see [the documentation](https:/
 ## Architecture
 ![image](https://github.com/ecom-espirit/cfc-spryker-docs/assets/67737044/6bcdccee-6f37-413b-b9d0-413d5a53abae)
 
-* **Bridge** connects the CFC FirstSpirit module with the shop backend to allow fetching of product and category data to display it inside the ContentCreator
+* **Bridge** connects the FirstSpirit server with the shop backend to allow fetching of product and category data to display them when editing content
   * Implementation provided as Node.js based microservice
   * Needs to be hosted so that the FirstSpirit server can access it and it can access the Spryker Glue API
   * Can be obtained from [GitHub](https://github.com/e-Spirit/fcecom-bridge-api-spryker)

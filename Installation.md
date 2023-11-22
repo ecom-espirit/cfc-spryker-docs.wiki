@@ -9,7 +9,7 @@
 * To include the classes included in the modules, they have to be registered using the Spryker dependency providers
 * You can apply the given patch-file to perform the necessary modifications
 * Generate component CSS/JS by running `npm run yves`
-* For the Spryker PHP modules, follow their README (necessary code changes are already included in the patch-file):
+* For the Spryker PHP modules, follow their README:
   * [cfc-spryker-content](https://github.com/e-spirit/cfc-spryker-content)
   * [cfc-spryker-reference-components](https://github.com/e-spirit/cfc-spryker-reference-components)
 

@@ -5,13 +5,12 @@
   * By default this will be de_DE for German and en_US for English
 
 ## Install modules to Spryker
-* Spryker Demo Shop B2C
+* Install [Spryker Demo Shop B2C](https://github.com/spryker-shop/b2c-demo-shop
 * To include the classes included in the modules, they have to be registered using the Spryker dependency providers
-* You can apply the given patch-file to perform the necessary modifications
-* Generate component CSS/JS by running `npm run yves`
 * For the Spryker PHP modules, follow their README:
   * [cfc-spryker-content](https://github.com/e-spirit/cfc-spryker-content)
   * [cfc-spryker-reference-components](https://github.com/e-spirit/cfc-spryker-reference-components)
+* Generate reference components' CSS/JS by running `npm run yves`
 
 ## Setup Connect for Commerce
 * Setup [Spryker Bridge](https://github.com/e-Spirit/fcecom-bridge-api-spryker) according to its Readme
@@ -37,11 +36,11 @@ FirstSpiritContentConstants::FIRSTSPIRIT_PREVIEW_SCRIPT_URL | URL for the static
 FirstSpiritContentConstants::FIRSTSPIRIT_PREVIEW_SCRIPT_BASE_URL | URL of the FE API backend service for the frontend. Should end with "/api". | string |  
 FirstSpiritContentConstants::FIRSTSPIRIT_PREVIEW_SCRIPT_LOG_LEVEL | Log level for the FE API client. | string |  
 FirstSpiritContentConstants::FIRSTSPIRIT_PREVIEW_AUTHENTICATION_TOKEN | Token to compare with "firstSpiritPreview" query parameter when determining preview mode. | string |  
-FirstSpiritContentConstants::FIRSTSPIRIT_FRONTEND_API_SERVER_URL | URL of the FE API backend service for the backend. Should end with "/api".The backend most likely runs in Docker, so the URL has to be reachable from within the container. | string |  
-FirstSpiritContentConstants::FIRSTSPIRIT_PREVIEW_RENDERED_TEMPLATE_CACHE_DURATION | Duration for the rendered template cache in seconds.0 to disable the cache entirely. | int | 7 days
-FirstSpiritContentConstants::FIRSTSPIRIT_PREVIEW_API_RESPONSE_CACHE_DURATION | Duration for the FE API backend response cache in seconds.0 to disable the cache entirely. | int | 5 minutes
-FirstSpiritContentConstants::FIRSTSPIRIT_PREVIEW_DISPLAY_BLOCK_RENDER_ERRORS | Wheter to render template errors in debug mode. | bool | false
-FirstSpiritContentConstants::FIRSTSPIRIT_SECTION_TEMPLATE_MAPPING | The FS section template mapping to Twig component.'*' as a key will act as catch-all if nothing else matched, likely to be used with fs-data-visualizer as fallback. | array | []
+FirstSpiritContentConstants::FIRSTSPIRIT_FRONTEND_API_SERVER_URL | URL of the FE API backend service for the backend. Should end with "/api". The backend most likely runs in Docker, so the URL has to be reachable from within the container. | string |  
+FirstSpiritContentConstants::FIRSTSPIRIT_PREVIEW_RENDERED_TEMPLATE_CACHE_DURATION | Duration for the rendered template cache in seconds. 0 to disable the cache entirely. | int | 7 days
+FirstSpiritContentConstants::FIRSTSPIRIT_PREVIEW_API_RESPONSE_CACHE_DURATION | Duration for the FE API backend response cache in seconds. 0 to disable the cache entirely. | int | 5 minutes
+FirstSpiritContentConstants::FIRSTSPIRIT_PREVIEW_DISPLAY_BLOCK_RENDER_ERRORS | Whether to render template errors in debug mode. | bool | false
+FirstSpiritContentConstants::FIRSTSPIRIT_SECTION_TEMPLATE_MAPPING | The FS section template mapping to Twig component. '*' as a key will act as catch-all if nothing else matched, likely to be used with fs-data-visualizer as fallback. | array | []
 FirstSpiritContentConstants::FIRSTSPIRIT_CONTENT_PAGE_URL_PREFIX | The prefix to be used in routes to FS content pages. | string | content
 FirstSpiritContentConstants::FIRSTSPIRIT_CONTENT_PAGE_TEMPLATE_MAPPING | The FS page layout mapping to Twig templates. | array | []
 FirstSpiritContentConstants::FIRSTSPIRIT_DOM_EDITOR_TEMPLATE_MAPPING | The DOM editor template mapping to Twig templates. | array | []

@@ -5,7 +5,7 @@
   * By default this will be de_DE for German and en_US for English
 
 ## Install modules to Spryker
-* Install [Spryker Demo Shop B2C](https://github.com/spryker-shop/b2c-demo-shop)
+* Install [Spryker Demo Shop B2C](https://github.com/spryker-shop/b2c-demo-shop/)
 * To include the classes included in the modules, they have to be registered using the Spryker dependency providers
 * For the Spryker PHP modules, follow their README:
   * [cfc-spryker-content](https://github.com/e-spirit/cfc-spryker-content)
